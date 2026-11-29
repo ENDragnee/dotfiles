@@ -60,6 +60,7 @@
     spotdl
     chess-tui
     stockfish
+    picard
 
     # --- Development & AI ---
     gh

@@ -34,7 +34,10 @@
       "com.usebottles.bottles"
       "net.lutris.Lutris"
       "net.davidotek.pupgui2" # ProtonUp-Qt
-      "org.freedesktop.Platform.VulkanLayer.MangoHud"
+      # VulkanLayer extensions ship per runtime branch; match the GNOME bases
+      # used by Bottles (GNOME 50 -> 25.08) and Lutris (GNOME 51 -> 26.08)
+      "org.freedesktop.Platform.VulkanLayer.MangoHud//25.08"
+      "org.freedesktop.Platform.VulkanLayer.MangoHud//26.08"
 
       # --- Media & Reading ---
       "com.obsproject.Studio"
