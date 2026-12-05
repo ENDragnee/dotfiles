@@ -10,7 +10,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     claude-desktop = {
-      url = "github:poeck/claude-desktop-nix-flake";
+      url = "github:aaddrick/claude-desktop-debian";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dms = {
@@ -48,7 +48,7 @@
         specialArgs = { inherit inputs; };
         modules = [
           ./hosts/iced
-          claude-desktop.nixosModules.default
+          # claude-desktop.nixosModules.default
           nix-flatpak.nixosModules.nix-flatpak
 
           home-manager.nixosModules.home-manager

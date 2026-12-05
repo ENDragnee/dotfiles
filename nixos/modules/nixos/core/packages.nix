@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 {
   nixpkgs.config.allowUnfree = true;
 
@@ -6,7 +6,7 @@
     enable = true;
     binfmt = true;
   };
-  programs.claude-desktop.enable = true;
+  # programs.claude-desktop.enable = true;
   programs.steam.enable = true;
   programs.dconf.enable = true;
   programs.seahorse.enable = true;
@@ -31,5 +31,6 @@
     libmtp
     m17n_db
     adwaita-icon-theme
+    inputs.claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop-fhs
   ];
 }
