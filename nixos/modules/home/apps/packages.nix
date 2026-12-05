@@ -68,6 +68,7 @@
     gcc
     gnumake
     nodejs_24
+    python314
     bun
     pnpm
     go
