@@ -28,6 +28,7 @@
     vim
     wget
     git
+    tldr
     libmtp
     m17n_db
     adwaita-icon-theme
