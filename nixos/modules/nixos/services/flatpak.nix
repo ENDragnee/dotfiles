@@ -50,7 +50,7 @@
 
       # --- Utilities & Theming ---
       "com.github.tchx84.Flatseal"
-      "org.freedownloadmanager.Manager"
+      # "org.freedownloadmanager.Manager"
       "org.gnome.clocks"
       "org.gtk.Gtk3theme.adw-gtk3-dark"
     ];
