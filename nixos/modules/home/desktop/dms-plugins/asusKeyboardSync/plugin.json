@@ -1,0 +1,13 @@
+{
+    "id": "asusKeyboardSync",
+    "name": "ASUS Keyboard Sync",
+    "description": "Sets the ASUS Aura keyboard backlight to the current shell theme colour",
+    "version": "1.0.0",
+    "author": "ENDragnee",
+    "type": "daemon",
+    "capabilities": ["theme", "aura"],
+    "component": "./AsusKeyboardSync.qml",
+    "settings": "./AsusKeyboardSyncSettings.qml",
+    "icon": "keyboard",
+    "permissions": ["settings_read", "settings_write", "process"]
+}
