@@ -1,0 +1,15 @@
+{
+    "id": "readMode",
+    "name": "Read Mode",
+    "description": "Turns the whole screen grayscale on niri (needs the dms:read-mode layer-rule). Adds a Control Center toggle and an IPC target (dms ipc call readMode toggle).",
+    "version": "1.0.0",
+    "author": "ENDragnee",
+    "type": "composite",
+    "capabilities": ["daemon", "control-center"],
+    "components": {
+        "daemon": "./ReadModeDaemon.qml",
+        "widget": "./ReadModeWidget.qml"
+    },
+    "icon": "menu_book",
+    "permissions": ["settings_read", "settings_write"]
+}

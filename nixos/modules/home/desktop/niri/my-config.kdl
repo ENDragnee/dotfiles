@@ -134,3 +134,20 @@ hotkey-overlay {
         off
     }
 }
+
+// Read mode (grayscale), toggled by the DMS Read Mode plugin. The plugin shows
+// a transparent overlay layer; niri desaturates what is behind it. No blur pass,
+// so text stays sharp, and the rule only touches this layer, so it can stay on.
+layer-rule {
+    match namespace="^dms:read-mode$"
+    background-effect {
+        blur false
+        xray false
+        saturation 0.0
+        noise 0.0
+    }
+}
+
+binds {
+    Mod+G hotkey-overlay-title="Toggle Read Mode (grayscale)" { spawn "dms" "ipc" "call" "readMode" "toggle"; }
+}

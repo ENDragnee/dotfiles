@@ -22,6 +22,7 @@
     # Local plugins. No `settings` here: setting any would make the module
     # take over plugin_settings.json and wipe settings of UI-installed plugins.
     plugins.asusKeyboardSync.src = ./dms-plugins/asusKeyboardSync;
+    plugins.readMode.src = ./dms-plugins/readMode;
 
     clipboardSettings = {
       maxHistory = 1000;
