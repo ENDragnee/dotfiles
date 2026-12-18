@@ -4,7 +4,6 @@
     [General]
     disabledTrayIcon=false
     showStartupLaunchMessage=false
-    useGrimAdapter=true
   '';
 
 }
