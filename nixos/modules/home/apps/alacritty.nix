@@ -1,14 +1,6 @@
 { ... }:
 {
-  programs.alacritty = {
-    enable = true;
-    settings = {
-      env.TERM = "xterm-256color";
-      font = {
-        size = 14;
-      };
-      scrolling.multiplier = 5;
-      selection.save_to_clipboard = true;
-    };
-  };
+  # Package only: the config is the repo's alacritty/ dir, linked through
+  # links.txt. With no `settings`, home-manager writes no alacritty.toml.
+  programs.alacritty.enable = true;
 }

@@ -1,15 +1,13 @@
 [general]
+# dank-theme.toml is written by DMS and follows the wallpaper.
 import = [
-  # "~/.config/alacritty/dank-theme.toml"
-  "~/.config/alacritty/my-theme.toml"
+  "~/.config/alacritty/dank-theme.toml"
+  # "~/.config/alacritty/my-theme.toml"
 ]
 
 [env]
+TERM = "xterm-256color"
 WINIT_X11_SCALE_FACTOR = "1.0"
-
-[terminal.shell]
-program = "/usr/bin/fish"
-args = ["-c", "~/bin/tests/start_zelliji.sh"]
 
 [window]
 decorations = "None"
@@ -18,6 +16,7 @@ opacity = 0.8
 
 [scrolling]
 history = 50000
+multiplier = 5
 
 [cursor]
 style = { shape = "Block", blinking = "On" }
@@ -28,7 +27,7 @@ unfocused_hollow = true
 hide_when_typing = true
 
 [selection]
-save_to_clipboard = false
+save_to_clipboard = true
 
 [bell]
 duration = 0
@@ -45,20 +44,20 @@ bindings = [
 ]
 
 [font]
-size = 16
+size = 14
 
 [font.bold]
-family = "FantasqueSansM Nerd Font Propo"
+family = "FiraCode Nerd Font"
 style = "Bold"
 
 [font.bold_italic]
-family = "FantasqueSansM Nerd Font Propo"
+family = "FiraCode Nerd Font"
 style = "Bold Italic"
 
 [font.italic]
-family = "FantasqueSansM Nerd Font Propo"
+family = "FiraCode Nerd Font"
 style = "Italic"
 
 [font.normal]
-family = "FantasqueSansM Nerd Font Propo"
+family = "FiraCode Nerd Font"
 style = "Regular"

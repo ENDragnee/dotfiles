@@ -1,6 +1,8 @@
 { ... }:
 {
   imports = [
+    ./dotfiles.nix
+
     ./shell/direnv.nix
     ./shell/fish.nix
     ./shell/git.nix

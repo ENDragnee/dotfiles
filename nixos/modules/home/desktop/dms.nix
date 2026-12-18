@@ -1,8 +1,9 @@
 { inputs, ... }:
 {
   imports = [
+    # No inputs.dms.homeModules.niri: it generates ~/.config/niri/config.kdl,
+    # which now lives in the repo (niri/config.kdl) and includes DMS's files.
     inputs.dms.homeModules.dank-material-shell
-    inputs.dms.homeModules.niri
   ];
 
   programs.dank-material-shell = {
@@ -32,26 +33,6 @@
       disabled = false;
       disableHistory = false;
       disablePersist = true;
-    };
-    niri = {
-      enableKeybinds = false;
-      includes = {
-        enable = true;
-        override = true;
-        # originalFileName = "base";
-        filesToInclude = [
-          "../custom"
-          "alttab"
-          "animations"
-          "binds"
-          "colors"
-          "cursor"
-          "layout"
-          "outputs"
-          "windowrules"
-          "wpblur"
-        ];
-      };
     };
   };
 }

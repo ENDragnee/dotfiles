@@ -1,0 +1,47 @@
+# Live symlinks from $HOME into this repo: one "<repo path> <home path> [tag]"
+# per line, space-separated. Read by home-manager on NixOS
+# (nixos/modules/home/dotfiles.nix) and by ./link-dotfiles.sh everywhere else,
+# so both setups use the same files. Edits apply without a rebuild and show up
+# in `git status`.
+#
+# Tag no-home-manager: linked only by ./link-dotfiles.sh, because a
+# home-manager module builds that config instead (see the comment by it).
+
+# --- Desktop (niri + DMS) ---
+niri       .config/niri
+hypr       .config/hypr
+fuzzel     .config/fuzzel
+labwc      .config/labwc
+
+# --- Terminal & shell ---
+kitty      .config/kitty
+ghostty    .config/ghostty
+alacritty  .config/alacritty
+zellij     .config/zellij
+yazi       .config/yazi
+fastfetch  .config/fastfetch
+# fish: dirs only. fish rewrites fish_variables in place, and home-manager
+# owns config.fish on NixOS.
+fish/conf.d       .config/fish/conf.d
+fish/functions    .config/fish/functions
+
+# --- Editor ---
+# NixOS: modules/home/editor/nvchad builds ~/.config/nvim from nvim/.
+nvim       .config/nvim  no-home-manager
+
+# --- Not used on this machine; uncomment where needed ---
+# doom              .config/doom
+# nvim-android-dev  .config/nvim-android-dev
+# nvim-qt           .config/nvim-qt
+# waybar            .config/waybar
+# wlogout           .config/wlogout
+# rofi              .config/rofi
+# mako              .config/mako
+# dunst             .config/dunst
+# clipcat           .config/clipcat
+# quickshell        .config/quickshell
+# i3                .config/i3
+# qtile             .config/qtile
+# xmonad            .xmonad
+# polybar           .config/polybar
+# picom.conf        .config/picom/picom.conf

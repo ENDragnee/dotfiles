@@ -1,10 +1,10 @@
-background=#151422
+# themes/dankcolors is written by DMS and follows the wallpaper.
+theme=dankcolors
 background-opacity=0.75
 unfocused-split-opacity=0.5
-foreground=#d8dee9
 
-font-family="FantasqueSansM Nerd Font Propo"
-font-size=16
+font-family="FiraCode Nerd Font"
+font-size=14
 
 keybind = alt+w=close_surface
 keybind = ctrl+shift+t=new_tab

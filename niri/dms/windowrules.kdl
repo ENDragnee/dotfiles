@@ -1,4 +1,4 @@
-// Window rules.
+// // Window rules.
 window-rule {
     match app-id=r#"^org\.wezfurlong\.wezterm$"#
     default-column-width {}
@@ -10,75 +10,75 @@ window-rule {
 
 window-rule {
     match app-id=r#"brave-browser$"#
-    open-on-workspace "" 
+    open-on-workspace "1" 
     open-maximized true
 }
 window-rule {
     match app-id=r#"firefox$"#
-    open-on-workspace "" 
+    open-on-workspace "2" 
     open-maximized true
 }
 window-rule {
     match app-id=r#"zen$"#
-    open-on-workspace "" 
+    open-on-workspace "2" 
     open-maximized true
 }
 
 window-rule {
     match app-id=r#"^libreoffice-.*$"#
-    open-on-workspace ""
+    open-on-workspace "3"
     open-maximized true
 }
 
 
 window-rule {
     match app-id=r#"steam$"#
-    open-on-workspace ""
+    open-on-workspace "4"
     open-maximized true
 }
 window-rule {
     match app-id=r#"^net\.lutris\.Lutris$"#
-    open-on-workspace ""
+    open-on-workspace "4"
 }
 window-rule {
     match app-id=r#"lutris$"#
-    open-on-workspace ""
+    open-on-workspace "4"
 }
 window-rule {
     match app-id=r#"^com\.usebottles\.bottles$"#
-    open-on-workspace ""
+    open-on-workspace "4"
 }
 
 window-rule {
     match app-id=r#"^org\.telegram\.desktop$"#
-    open-on-workspace ""
+    open-on-workspace "5"
 }
 
 
 window-rule {
     match app-id=r#"^virt-manager$"#
-    open-on-workspace ""
+    open-on-workspace "6"
 }
 
 
 window-rule {
     match app-id=r#"code"#
-    open-on-workspace ""
+    open-on-workspace "7"
 }
 window-rule {
     match app-id=r#"jetbrains-idea-ce"#
-    open-on-workspace ""
+    open-on-workspace "7"
 }
 
 
 window-rule {
     match app-id=r#"^com\.github\.taiko2k\.tauonmb$"#
-    open-on-workspace ""
+    open-on-workspace "9"
 }
 window-rule {
     match app-id=r#"Spotify"#
     open-maximized true
-    open-on-workspace ""
+    open-on-workspace "9"
 }
 
 
