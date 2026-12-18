@@ -13,6 +13,7 @@
     ./hardware/bluetooth.nix
     ./hardware/nvidia.nix
 
+    ./desktop/keyring.nix
     ./desktop/niri.nix
     ./desktop/portals.nix
     ./desktop/sddm.nix

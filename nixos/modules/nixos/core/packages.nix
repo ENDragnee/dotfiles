@@ -9,7 +9,6 @@
   # programs.claude-desktop.enable = true;
   programs.steam.enable = true;
   programs.dconf.enable = true;
-  programs.seahorse.enable = true;
   programs.kdeconnect.enable = true;
   programs.fish.enable = true;
   programs.nix-ld.enable = true;

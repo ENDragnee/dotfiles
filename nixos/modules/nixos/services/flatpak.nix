@@ -50,6 +50,7 @@
 
       # --- Utilities & Theming ---
       "com.github.tchx84.Flatseal"
+      "app.drey.KeyRack" # GTK4 viewer for keyring and per-flatpak secrets
       # "org.freedownloadmanager.Manager"
       "org.gnome.clocks"
       "org.gtk.Gtk3theme.adw-gtk3-dark"
