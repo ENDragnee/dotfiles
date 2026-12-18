@@ -38,6 +38,7 @@
     slurp
     flameshot
     hyprpicker
+    gradia
 
     # --- GUI Apps ---
     nemo-with-extensions
