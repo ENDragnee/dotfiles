@@ -1,0 +1,7 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:mime-ext"
+rev = "67cefda"
+hash = "606a2b2f306ad947de3fc805ad9ecee3"
+
+[flavor]
+deps = []
