@@ -4,15 +4,6 @@ if not status is-interactive
     exit
 end
 
-alias ls "lsd --color=auto --sort 'extension'"
-alias la "lsd -a --sort 'extension'"
-alias ll "lsd -lah --sort 'extension'"
-alias l "lsd --sort 'extension'"
-alias clear "clear && colorscript -r"
-alias y yazi
-alias ne fastfetch
-alias cd z
-
 if test -f ~/.config/fish/functions/load-secrets.fish
     source ~/.config/fish/functions/load-secrets.fish
 end
@@ -61,3 +52,18 @@ function __zellij_rename_prompt_hook --on-event fish_prompt
     functions -e __zellij_rename_prompt_hook
     zellij_tab_name_update
 end
+
+# abbr -a ls lsd
+# abbr -a la 'lsd -a'
+# abbr -a ll 'lsd -la'
+# abbr -a l 'lsd -1'
+
+alias clear "clear && colorscript -r"
+alias y yazi
+alias ne fastfetch
+alias cd z
+
+alias ls "lsd"
+alias la "lsd -a"
+alias ll "lsd -lah"
+alias l "lsd --oneline"
