@@ -17,7 +17,7 @@ music = [
 	{ run = 'vlc %s', orphan = true, desc = "Open with Vlc" },
 ]
 image = [
-	{ run = 'org.nomacs.ImageLounge %s1', orphan = true, desc = "Open with Vlc" },
+	{ run = 'org.nomacs.ImageLounge %s1', orphan = true, desc = "Open with Nomacs" },
 ]
 video = [
 	{ run = 'vlc %s', orphan = true, desc = "Open with Vlc" },
