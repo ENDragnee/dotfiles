@@ -23,23 +23,31 @@
       zoxide
       tree
       file
-      zoxide
+      glow
+      tldr
       dwt1-shell-color-scripts
       kitty
-      alacritty
+      ghostty-bin # the ghostty package is Linux-only
       qbittorrent
       qalculate-gtk
-      spotify
-      spicetify-cli
       ngrok
 
       # Archives & Downloaders
       zip
       unzip
       p7zip
+      xz
+      zstd
       yt-dlp
       spotdl
       aria2
+
+      # Media & Fun
+      vlc-bin
+      ani-cli
+      picard
+      chess-tui
+      stockfish
 
       # Git & Terminal Multiplexing
       zellij
@@ -51,6 +59,9 @@
       dnsutils
       nmap
       socat
+      mtr
+      ipcalc
+      iftop
 
       # Essential Dev Tools
       git
@@ -63,9 +74,12 @@
       yarn
       go
       python3
-      rustup
       lua
       stylua
+      tree-sitter
+      gnupg
+      openssl
+      android-tools
       antigravity-cli
       # antigravity-ide
       opencode
@@ -86,6 +100,8 @@
       # Essential Fonts (Cross-platform compatible)
       nerd-fonts.hack
       nerd-fonts.fira-mono
+      nerd-fonts.fira-code
+      liberation_ttf
       nerd-fonts.jetbrains-mono
     ]
     ++ (

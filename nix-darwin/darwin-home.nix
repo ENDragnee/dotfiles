@@ -5,11 +5,19 @@
 }:
 {
   imports = [
-    # Import your specific modules for git, fish, and neovim
+    # Shared with NixOS
+    ../nixos/modules/home/dotfiles.nix # links the configs listed in ../links.txt
+    ../nixos/modules/home/shell/direnv.nix
+    ../nixos/modules/home/shell/fish.nix
+    ../nixos/modules/home/shell/git.nix
+    ../nixos/modules/home/apps/alacritty.nix
+    ../nixos/modules/home/apps/spicetify.nix
+    ../nixos/modules/home/editor/nvchad # Lua in ../nvim/lua/custom
+
+    # macOS only
     ./modules/home-manager/fish.nix
-    ./modules/home-manager/git.nix
-    ../nixos/modules/home/editor/nvchad # shared with NixOS; Lua in ../nvim/lua/custom
     ./modules/home-manager/packages.nix
+    ./modules/home-manager/rust.nix
   ];
 
   home.username = "mastwal";
@@ -22,7 +30,10 @@
 
   home.sessionVariables = {
     EDITOR = "nvim";
+    TERMINAL = "kitty";
   };
+
+  dotfiles.path = "${config.home.homeDirectory}/Work/dotfiles";
 
   dotfiles.nvchad = {
     java.enable = true;

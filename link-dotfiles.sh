@@ -1,14 +1,17 @@
 #!/usr/bin/env bash
 # Link the configs listed in links.txt into $HOME. For distros without
-# home-manager; on NixOS, home-manager does this from the same file.
+# home-manager; on NixOS and nix-darwin, home-manager does this from the same file.
 # Anything already at a target that isn't the right link is moved to
 # <target>.backup first. Safe to re-run.
 set -euo pipefail
 
 repo="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-while read -r src dest _tags; do
+os="$(uname -s)"
+
+while read -r src dest tags; do
 	case "$src" in '' | '#'*) continue ;; esac
+	case "$os $tags" in Darwin*linux-only*) continue ;; esac
 	from="$repo/$src"
 	to="$HOME/$dest"
 

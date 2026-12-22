@@ -1,4 +1,9 @@
-{ config, lib, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 let
   cfg = config.dotfiles;
 
@@ -11,6 +16,9 @@ let
     (map (line: lib.filter (word: word != "") (lib.splitString " " line)))
     # Tagged no-home-manager: a home-manager module builds that config instead.
     (lib.filter (words: !lib.elem "no-home-manager" (lib.drop 2 words)))
+    (lib.filter (
+      words: !(pkgs.stdenv.hostPlatform.isDarwin && lib.elem "linux-only" (lib.drop 2 words))
+    ))
   ];
 in
 {

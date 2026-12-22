@@ -11,22 +11,28 @@ edit = [
 	{ run = '$EDITOR %s', block = true, desc = "Edit in terminal" },
 ]
 pdf = [
-	{ run = 'papers %s1', orphan = true, desc = "Open with Papers" },
+	{ run = 'papers %s1', orphan = true, desc = "Open with Papers", for = "linux" },
+	{ run = 'open %s1', orphan = true, desc = "Open with default app", for = "macos" },
 ]
 music = [
-	{ run = 'vlc %s', orphan = true, desc = "Open with Vlc" },
+	{ run = 'vlc %s', orphan = true, desc = "Open with Vlc", for = "linux" },
+	{ run = 'open -a VLC %s', orphan = true, desc = "Open with VLC", for = "macos" },
 ]
 image = [
-	{ run = 'org.nomacs.ImageLounge %s1', orphan = true, desc = "Open with Nomacs" },
+	{ run = 'org.nomacs.ImageLounge %s1', orphan = true, desc = "Open with Nomacs", for = "linux" },
+	{ run = 'open %s1', orphan = true, desc = "Open with default app", for = "macos" },
 ]
 video = [
-	{ run = 'vlc %s', orphan = true, desc = "Open with Vlc" },
+	{ run = 'vlc %s', orphan = true, desc = "Open with Vlc", for = "linux" },
+	{ run = 'open -a VLC %s', orphan = true, desc = "Open with VLC", for = "macos" },
 ]
 epub = [
-	{ run = 'com.github.johnfactotum.Foliate %s1', orphan = true, desc = "Open EPUB" },
+	{ run = 'com.github.johnfactotum.Foliate %s1', orphan = true, desc = "Open EPUB", for = "linux" },
+	{ run = 'open %s1', orphan = true, desc = "Open with default app", for = "macos" },
 ]
 media = [
-	{ run = 'vlc %s', orphan = true, desc = "Open with Vlc" },
+	{ run = 'vlc %s', orphan = true, desc = "Open with Vlc", for = "linux" },
+	{ run = 'open -a VLC %s', orphan = true, desc = "Open with VLC", for = "macos" },
 ]
 
 # 2. Map MIME types to those openers (the first item in `use` is the default)
