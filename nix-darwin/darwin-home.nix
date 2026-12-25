@@ -18,6 +18,7 @@
     ./modules/home-manager/fish.nix
     ./modules/home-manager/packages.nix
     ./modules/home-manager/rust.nix
+    ./modules/home-manager/spicetify.nix
   ];
 
   home.username = "mastwal";
