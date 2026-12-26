@@ -41,4 +41,16 @@
     adwaita-icon-theme
     inputs.claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop-fhs
   ];
+  # environment.plasma6.excludePackages = with pkgs.kdePackages; [
+  #   konsole # Terminal emulator
+  #   plasma-browser-integration # Browser integration extension host
+  #   # elisa # Music player
+  #   # kate # Text editor
+  #   # okular # Document / PDF viewer
+  #   # gwenview # Image viewer
+  #   # ark # Archive manager
+  #   # spectacle # Screenshot tool
+  #   # khelpcenter # Help viewer
+  #   # krdp # Remote desktop server
+  # ];
 }
