@@ -62,6 +62,7 @@
     chess-tui
     stockfish
     picard
+    unrar
 
     # --- Development & AI ---
     gh
